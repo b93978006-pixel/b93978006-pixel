@@ -1,18 +1,16 @@
-# Bernice Gifty.B 
+# Bernice Gifty.B
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=8B9A91&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Learning+by+building.;Curious+about+technology+and+the+world](https://readme-typing-svg.demolab.com?font=Georgia\&size=22\&duration=3000\&pause=1000\&color=8B9A91\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student;Learning+by+building.;Curious+about+technology+and+the+world)." alt="Typing introduction" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=8B9A91&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Learning+by+building.;Curious+about+technology+and+the+world" alt="Typing introduction" />
+</p>
 
-\<p align="center">
-&#x20; 👾
-\</p>
+<p align="center">
+  👾
+</p>
 
-\<p align="center">
-&#x20; \<i>Collecting ideas. Connecting dots. Building things.\</i>
-\</p>
-
----
+<p align="center">
+  <i>Collecting ideas. Connecting dots. Building things.</i>
+</p>
 
 ### About
 
