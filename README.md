@@ -88,11 +88,17 @@ When I'm not coding, I'm probably exploring:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=b93978006-pixel&bg_color=00000000&color=8B9A91&line=8B9A91&point=B7C5BC&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 </p>
 
+
 ## A Little Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/b93978006-pixel/b93978006-pixel/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/b93978006-pixel/b93978006-pixel/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/b93978006-pixel/b93978006-pixel/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/b93978006-pixel/b93978006-pixel/output/github-contribution-grid-snake.svg">
+  </picture>
 </p>
+
 
 ---
 
